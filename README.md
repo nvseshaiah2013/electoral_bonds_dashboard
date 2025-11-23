@@ -30,8 +30,6 @@ A comprehensive dashboard to visualize and analyze Electoral Bonds data. This ap
 
 ## 📸 Screenshots
 
-*(Add your screenshots here)*
-
 ### Dashboard Overview
 ![Dashboard Overview](screenshots/dashboard_overview.png)
 
