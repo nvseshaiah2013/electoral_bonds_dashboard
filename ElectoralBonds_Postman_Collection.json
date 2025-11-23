@@ -1,0 +1,192 @@
+{
+	"info": {
+		"name": "Electoral Bonds Dashboard",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Buyers",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/read-buyers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"read-buyers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Redeemers",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/read-redeemers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"read-redeemers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Companies",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/companies",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"companies"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Parties",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/parties",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"parties"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Bonds by Company Name",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/companies/?companyName=ExampleCompany",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"companies",
+						""
+					],
+					"query": [
+						{
+							"key": "companyName",
+							"value": "ExampleCompany",
+							"description": "Name of the company to filter bonds"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Bonds by Party Name",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/parties/?partyName=ExampleParty",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"parties",
+						""
+					],
+					"query": [
+						{
+							"key": "partyName",
+							"value": "ExampleParty",
+							"description": "Name of the party to filter bonds"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Company Summary",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/companies-summary/?companyName=ExampleCompany",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"companies-summary",
+						""
+					],
+					"query": [
+						{
+							"key": "companyName",
+							"value": "ExampleCompany",
+							"description": "Name of the company for summary"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Party Summary",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/parties-summary/?partyName=ExampleParty",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"parties-summary",
+						""
+					],
+					"query": [
+						{
+							"key": "partyName",
+							"value": "ExampleParty",
+							"description": "Name of the party for summary"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

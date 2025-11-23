@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electoral Bonds Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Electoral Bonds Dashboard</h1>
+            <p>Transparency in Political Funding</p>
+        </header>
+
+        <section class="summary-cards">
+            <div class="card">
+                <h3>Total Purchased</h3>
+                <p id="total-purchased">Loading...</p>
+            </div>
+            <div class="card">
+                <h3>Total Redeemed</h3>
+                <p id="total-redeemed">Loading...</p>
+            </div>
+            <div class="card">
+                <h3>Top Donor</h3>
+                <p id="top-donor">Loading...</p>
+                <small id="top-donor-amount"></small>
+            </div>
+            <div class="card">
+                <h3>Top Receiver</h3>
+                <p id="top-receiver">Loading...</p>
+                <small id="top-receiver-amount"></small>
+            </div>
+        </section>
+
+        <section class="charts-section">
+            <div class="chart-container">
+                <h2>Top 10 Political Parties (Redeemers)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="partiesChart"></canvas>
+                </div>
+            </div>
+            <div class="chart-container">
+                <h2>Top 10 Companies (Buyers)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="companiesChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="tables-section">
+            <div class="table-container">
+                <div class="table-header">
+                    <h2>Political Parties Data</h2>
+                    <input type="text" id="party-search" class="search-input" placeholder="Search parties...">
+                </div>
+                <div class="table-wrapper">
+                    <table id="parties-table">
+                        <thead>
+                            <tr>
+                                <th>Party Name</th>
+                                <th>Total Amount (₹)</th>
+                                <th>Count</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Rows will be populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <div class="table-header">
+                    <h2>Companies Data</h2>
+                    <input type="text" id="company-search" class="search-input" placeholder="Search companies...">
+                </div>
+                <div class="table-wrapper">
+                    <table id="companies-table">
+                        <thead>
+                            <tr>
+                                <th>Company Name</th>
+                                <th>Total Amount (₹)</th>
+                                <th>Count</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Rows will be populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal -->
+    <div id="details-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Details</h2>
+            <p id="modal-summary" class="modal-summary"></p>
+            <div class="table-wrapper modal-table-wrapper">
+                <table id="modal-table">
+                    <thead>
+                        <tr>
+                            <th>Bond No.</th>
+                            <th>Amount (₹)</th>
+                            <th>Purchase Date</th>
+                            <th>Redemption Date</th>
+                            <th id="modal-counterparty-header">Counterparty</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
